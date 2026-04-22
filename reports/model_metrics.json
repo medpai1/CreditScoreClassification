@@ -1,0 +1,110 @@
+{
+  "models": {
+    "Random Forest": {
+      "metrics": {
+        "accuracy": 0.7987,
+        "precision": 0.7986,
+        "recall": 0.7987,
+        "f1_score": 0.7985
+      },
+      "feature_importances": {
+        "Age": 0.089592,
+        "Annual_Income": 0.123509,
+        "Num_Bank_Accounts": 0.089309,
+        "Num_Credit_Card": 0.117202,
+        "Num_of_Delayed_Payment": 0.087572,
+        "Credit_Utilization_Ratio": 0.054805,
+        "Total_EMI_per_month": 0.107404,
+        "Credit_History_Age_Formated": 0.169454,
+        "Auto_Loan": 0.013269,
+        "Credit-Builder_Loan": 0.013431,
+        "Personal_Loan": 0.013338,
+        "Home_Equity_Loan": 0.01319,
+        "Mortgage_Loan": 0.013189,
+        "Student_Loan": 0.012994,
+        "Debt_Consolidation_Loan": 0.012771,
+        "Payday_Loan": 0.013988,
+        "Missed_Payment_Day": 0.00235,
+        "Payment_of_Min_Amount_Yes": 0.052634
+      },
+      "best_params": {
+        "bootstrap": false,
+        "max_depth": 40,
+        "max_features": "sqrt",
+        "min_samples_leaf": 1,
+        "min_samples_split": 12,
+        "n_estimators": 416
+      }
+    },
+    "XGBoost": {
+      "metrics": {
+        "accuracy": 0.7865,
+        "precision": 0.7862,
+        "recall": 0.7865,
+        "f1_score": 0.7861
+      },
+      "feature_importances": {
+        "Age": 0.040271,
+        "Annual_Income": 0.04871,
+        "Num_Bank_Accounts": 0.062829,
+        "Num_Credit_Card": 0.074788,
+        "Num_of_Delayed_Payment": 0.039231,
+        "Credit_Utilization_Ratio": 0.029561,
+        "Total_EMI_per_month": 0.046672,
+        "Credit_History_Age_Formated": 0.049006,
+        "Auto_Loan": 0.038694,
+        "Credit-Builder_Loan": 0.037205,
+        "Personal_Loan": 0.039217,
+        "Home_Equity_Loan": 0.037211,
+        "Mortgage_Loan": 0.037695,
+        "Student_Loan": 0.03846,
+        "Debt_Consolidation_Loan": 0.037857,
+        "Payday_Loan": 0.037859,
+        "Missed_Payment_Day": 0.039184,
+        "Payment_of_Min_Amount_Yes": 0.265549
+      },
+      "best_params": {
+        "colsample_bytree": 0.677264,
+        "gamma": 0.08977,
+        "learning_rate": 0.104692,
+        "max_depth": 11,
+        "min_child_weight": 1,
+        "n_estimators": 441,
+        "reg_alpha": 0.282394,
+        "reg_lambda": 1.655109,
+        "subsample": 0.627091
+      }
+    }
+  },
+  "feature_names": [
+    "Age",
+    "Annual_Income",
+    "Num_Bank_Accounts",
+    "Num_Credit_Card",
+    "Num_of_Delayed_Payment",
+    "Credit_Utilization_Ratio",
+    "Total_EMI_per_month",
+    "Credit_History_Age_Formated",
+    "Auto_Loan",
+    "Credit-Builder_Loan",
+    "Personal_Loan",
+    "Home_Equity_Loan",
+    "Mortgage_Loan",
+    "Student_Loan",
+    "Debt_Consolidation_Loan",
+    "Payday_Loan",
+    "Missed_Payment_Day",
+    "Payment_of_Min_Amount_Yes"
+  ],
+  "dataset": {
+    "total_samples": 100000,
+    "train_samples": 70000,
+    "test_samples": 30000,
+    "num_features": 18,
+    "class_labels": [
+      -1,
+      0,
+      1
+    ]
+  }
+}
